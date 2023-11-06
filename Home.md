@@ -1,3 +1,8 @@
+<img align=right src="https://avatars.githubusercontent.com/u/140908402?s=100&v=4" 
+     alt="Helios Profiles Logo" /> 
+
+# Helios Profile Inventory
+
 ### AH-64D Apache
 * [BlueFin's Apache Profile for DCS](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/releases/latest) [[About the profile|DCS AH‐64D Apache: BlueFin's Profile]]
 
