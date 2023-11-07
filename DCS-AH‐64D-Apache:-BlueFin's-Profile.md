@@ -1,1 +1,0 @@
-This is information about the profile
