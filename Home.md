@@ -61,6 +61,11 @@
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
 |[![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/9578fba4-952e-48cd-bfb8-9b699d5e7f4a)](http://www.captzeen.com/helios/index.asp) [Capt Zeen's F/A-18C Profile](https://mega.nz/file/E9F0kB7J#ujSA9nUNDx88xVbx63c7-6jq3dKHzLkmuwqbsBseV6o)|DCS|[About](http://www.captzeen.com/helios/F18.asp) |
 
+### H-60 ( Blackhawk Variants)
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
+
+
 ### JF-17 Thunder
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
