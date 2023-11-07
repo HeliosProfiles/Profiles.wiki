@@ -6,70 +6,70 @@
 ### A-4E Skyhawk
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[Soyouz2000's A-4E Skyhawk Profile](https://mega.nz/file/REtUjRQa#1xtRuT27Nwbtg1O8yp9nuhlmm5AJZLTYFX7raO7ovzg)|DCS|[About](http://www.captzeen.com/helios/a4.asp) |
+|![Soyouz2000's Avator](https://avatars.githubusercontent.com/u/146282794?s=32&v=4)[Soyouz2000's A-4E Skyhawk Profile](https://mega.nz/file/REtUjRQa#1xtRuT27Nwbtg1O8yp9nuhlmm5AJZLTYFX7raO7ovzg)|DCS|[About](http://www.captzeen.com/helios/a4.asp) |
 
 ### A-10C Warthog
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[Capt Zeen's A-10C II profile](https://mega.nz/file/w91SEAba#CX8q6s8mbvF3Or3PQQBOiSIjjQe0_vG_yrX8is3RSxQ)|DCS|[About](http://www.captzeen.com/helios/a10cII.asp) This is the "II" version of the profile|
-|[Capt Zeen's A-10C profile](https://mega.nz/file/EpUwFA6S#XPutOcjamkPQFSEU4d-d36eiYCOba1joV1JdXBX1p3I)|DCS|[About](http://www.captzeen.com/helios/A10C.asp) This is the earlier version of the Charlie variant|
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb)[Capt Zeen's A-10C II profile](https://mega.nz/file/w91SEAba#CX8q6s8mbvF3Or3PQQBOiSIjjQe0_vG_yrX8is3RSxQ)|DCS|[About](http://www.captzeen.com/helios/a10cII.asp) This is the "II" version of the profile|
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb)[Capt Zeen's A-10C profile](https://mega.nz/file/EpUwFA6S#XPutOcjamkPQFSEU4d-d36eiYCOba1joV1JdXBX1p3I)|DCS|[About](http://www.captzeen.com/helios/A10C.asp) This is the earlier version of the Charlie variant|
 
 ### AH-64D Apache
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-| [BlueFin's Apache Profile](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/releases/latest) | DCS | [About](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima#dcs-ah-64d-profile-by-bluefinbima) | |
+|![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4) [BlueFin's Apache Profile](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/releases/latest) | DCS | [About](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima#dcs-ah-64d-profile-by-bluefinbima) | |
 
 ### AV-8B N/A Harrier
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[BlueFin's AV-8B N/A Profile](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima/releases/latest)| DCS | [About](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima#dcs-av-8b-na-profile)|
+|![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4)[BlueFin's AV-8B N/A Profile](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima/releases/latest)| DCS | [About](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima#dcs-av-8b-na-profile)|
 
 ### F-14 Tomcat
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[Capt Zeen's F-14 profile](https://mega.nz/file/ol0g0S4B#hkSWa0Pi0P1TAK2TktfkDMsEhzUYNqwadrk6YaKxtEc)|DCS|[About](http://www.captzeen.com/helios/F-14.asp)|
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb)[Capt Zeen's F-14 profile](https://mega.nz/file/ol0g0S4B#hkSWa0Pi0P1TAK2TktfkDMsEhzUYNqwadrk6YaKxtEc)|DCS|[About](http://www.captzeen.com/helios/F-14.asp)|
 
 ### F-15C Eagle
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|Capt Zeen's F-15C profile - _No current download link_|DCS|[About](http://www.captzeen.com/helios/F-15C.asp)|
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb)Capt Zeen's F-15C profile - _No current download link_|DCS|[About](http://www.captzeen.com/helios/F-15C.asp)|
 
 ### F-15E Strike Eagle
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[MadKreator's F-15E Profile](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37#dcs-f-15e-helios-profile-by-madkreator37)|
+|![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-15E Profile](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37#dcs-f-15e-helios-profile-by-madkreator37)|
 
 ### F-16 Viper
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |[Ice's Helios Profile](https://ihpff4bms.blogspot.com/2017/09/v421s-release.html)|BMS|[About](https://ihpff4bms.blogspot.com/2017/09/v421s-release.html) Long-standing profile for F-16 in Falcon BMS from Ice|
-|[Capt Zeen's F-16C profile](https://mega.nz/file/E9NDQayS#xF_juB1ykhClU-CLIPZ_Ws8HHa-ay1nIEY4Wh2eqQ-k)|DCS|[About](http://www.captzeen.com/helios/F16C.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's F-16C profile](https://mega.nz/file/E9NDQayS#xF_juB1ykhClU-CLIPZ_Ws8HHa-ay1nIEY4Wh2eqQ-k)|DCS|[About](http://www.captzeen.com/helios/F16C.asp) |
 
 ### F/A-18C Hornet
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's F/A-18C Profile](https://mega.nz/file/E9F0kB7J#ujSA9nUNDx88xVbx63c7-6jq3dKHzLkmuwqbsBseV6o)|DCS|[About](http://www.captzeen.com/helios/F18.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's F/A-18C Profile](https://mega.nz/file/E9F0kB7J#ujSA9nUNDx88xVbx63c7-6jq3dKHzLkmuwqbsBseV6o)|DCS|[About](http://www.captzeen.com/helios/F18.asp) |
 
 ### JF-17 Thunder
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's JF-17 Profile](https://mega.nz/file/po8zjayb#IlFyNLuY82CsubrBnxdXA5PEpFJDX4xczEq4Tng07Y4)|DCS|[About](http://www.captzeen.com/helios/JF-17.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's JF-17 Profile](https://mega.nz/file/po8zjayb#IlFyNLuY82CsubrBnxdXA5PEpFJDX4xczEq4Tng07Y4)|DCS|[About](http://www.captzeen.com/helios/JF-17.asp) |
 
 ### Ka-50 Black Shark
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's Ka-50 Profile](https://mega.nz/file/dt0DkYhC#MFOClLYNhE8qvahy4buGi8ynRFdDcCvgISnbIl09rFs)|DCS|[About](http://www.captzeen.com/helios/KA50v2.asp) There are multiple versions of this profile on Capt Zeen's site for different generations of the DCS module|
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's Ka-50 Profile](https://mega.nz/file/dt0DkYhC#MFOClLYNhE8qvahy4buGi8ynRFdDcCvgISnbIl09rFs)|DCS|[About](http://www.captzeen.com/helios/KA50v2.asp) There are multiple versions of this profile on Capt Zeen's site for different generations of the DCS module|
 
 ### L-39ZA Albatross
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's L-39ZA Profile](https://mega.nz/file/R0sRSJrR#FogfDrYnEvVBmyBNg8FZ-3dX1sQt4umz7ViwUoXJOlE)|DCS|[About](http://www.captzeen.com/helios/L39ZA.asp) This is the front cockpit only|
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's L-39ZA Profile](https://mega.nz/file/R0sRSJrR#FogfDrYnEvVBmyBNg8FZ-3dX1sQt4umz7ViwUoXJOlE)|DCS|[About](http://www.captzeen.com/helios/L39ZA.asp) This is the front cockpit only|
 
 
 ### Mi-8 MTV2 (Hip)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's Mi-8 MTV2 profile](https://mega.nz/file/Z1sSDAKb#OxsJrWI7-D91le7JK3lZbLLKYc-duqDdMiIwnBMStN4)|DCS|[About](http://www.captzeen.com/helios/MI-8_v2.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's Mi-8 MTV2 profile](https://mega.nz/file/Z1sSDAKb#OxsJrWI7-D91le7JK3lZbLLKYc-duqDdMiIwnBMStN4)|DCS|[About](http://www.captzeen.com/helios/MI-8_v2.asp) |
 
 ### MiG-21bis (Fishbed)
 | Profile | Platform | Comments |
@@ -79,35 +79,45 @@
 ### Mirage 2000C (M-2000C)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Soyouz2000's M-2000C Profile](https://mega.nz/file/RJUCETaD#dTLxDJMxLiciO-u4Krh25w4HAR84BYH8gSHDaB1aK18)|DCS| |
+| ![Soyouz2000's Avator](https://avatars.githubusercontent.com/u/146282794?s=32&v=4)[Soyouz2000's M-2000C Profile](https://mega.nz/file/RJUCETaD#dTLxDJMxLiciO-u4Krh25w4HAR84BYH8gSHDaB1aK18)|DCS| |
 | [NoNoBear's M-2000C Profile](https://cdn.discordapp.com/attachments/702224236030197760/1161554325735227422/M-2000C_BCA_Profile_1.0.10.hpf?ex=65546843&is=6541f343&hm=3a7dc47166ad66881557aa0f5e9c9e7789b101e984f96af88b28d4c22131a17d&)|DCS| |
+
+### P-47D Thunderbolt
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+|![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's P-47D Thunderbold _Coming soon_|DCS||
 
 ### P-51D Mustang (and TF-51D) 
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's P-51D & TF-51D Mustang profile](https://mega.nz/file/t18UxYwC#DuCAg4iJFqRlFv6WkYq26XSk46sJdI4PiybFiMBzcQk)|DCS|[About](http://www.captzeen.com/helios/P-51D.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's P-51D & TF-51D Mustang profile](https://mega.nz/file/t18UxYwC#DuCAg4iJFqRlFv6WkYq26XSk46sJdI4PiybFiMBzcQk)|DCS|[About](http://www.captzeen.com/helios/P-51D.asp) |
+
+### Dassault Rafale
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
+| ![Soyouz2000's Avator](https://avatars.githubusercontent.com/u/146282794?s=32&v=4) Soyouz2000's Rafale Profile _Coming Soon_ |DCS| This is for the Rafale mod from Split-Air |
 
 ### SA-342 (Gazelle)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's SA-342 profile](https://mega.nz/file/Zs01WR7B#fZvzMlk7tFQpYyyOU7Bz-2si7GFpriru6dueWHWqeX8)|DCS|[About](http://www.captzeen.com/helios/SA342.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's SA-342 profile](https://mega.nz/file/Zs01WR7B#fZvzMlk7tFQpYyyOU7Bz-2si7GFpriru6dueWHWqeX8)|DCS|[About](http://www.captzeen.com/helios/SA342.asp) |
 
 ### SU-25T (Frogfoot)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| Capt Zeen's SU-25T profile _No current download link_|DCS|[About](http://www.captzeen.com/helios/su25T.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) Capt Zeen's SU-25T profile _No current download link_|DCS|[About](http://www.captzeen.com/helios/su25T.asp) |
 
 ### SU-27 (Flanker)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| Capt Zeen's SU-27 profile _No current download link_|DCS|[About](http://www.captzeen.com/helios/SU-27.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) Capt Zeen's SU-27 profile _No current download link_|DCS|[About](http://www.captzeen.com/helios/SU-27.asp) |
 
 ### SU-33 (Flanker-D)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| Capt Zeen's SU-33 profile _No current download link_|DCS|[About](http://www.captzeen.com/helios/SU-33.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) Capt Zeen's SU-33 profile _No current download link_|DCS|[About](http://www.captzeen.com/helios/SU-33.asp) |
 
 ### UH-1H ( Iroquois / Huey)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [Capt Zeen's UH-1H profile ](https://mega.nz/file/Ng13gLIY#fLLhSlHNm9cQjYGUH3Q-GoWJXgYfH769MzWWk1AEXi8)|DCS|[About](http://www.captzeen.com/helios/UH1Hv2.asp) |
+|![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/cf244dab-a15b-4412-9097-60be06350acb) [Capt Zeen's UH-1H profile ](https://mega.nz/file/Ng13gLIY#fLLhSlHNm9cQjYGUH3Q-GoWJXgYfH769MzWWk1AEXi8)|DCS|[About](http://www.captzeen.com/helios/UH1Hv2.asp) |
