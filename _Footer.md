@@ -1,1 +1,1 @@
-This Wiki is an attempt to list some of the more popular profiles for Helios Virtual Cockpit.  This list is certainly not complete, however if you wish your profile to appear in the list, please feel free to update this wiki.
+This Wiki is an attempt to list some of the more popular profiles for Helios Virtual Cockpit.  This list is certainly not complete, however if you wish your profile (or someone else's) to appear in the list, please feel free to update this wiki.
