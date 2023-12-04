@@ -53,7 +53,8 @@
 ### F-16 Viper
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[Ice's Helios Profile](https://ihpff4bms.blogspot.com/2017/09/v421s-release.html)|BMS|[About](https://ihpff4bms.blogspot.com/2017/09/v421s-release.html) Long-standing profile for F-16 in Falcon BMS from Ice|
+|[Ice's Helios Profile Updated](https://forum.falcon-bms.com/topic/20238/ice-s-falcon-bms-profile-updated-for-bms-4-37)|BMS|Updated Ice's profile for F-16 Falcon in BMS from linknet|
+|[Ice's Helios Profile Original](https://ihpff4bms.blogspot.com/2017/09/v421s-release.html)|BMS|[About](https://ihpff4bms.blogspot.com/2017/09/v421s-release.html) Long-standing out of date profile for F-16 Falcon in BMS from Ice|
 |[![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/9578fba4-952e-48cd-bfb8-9b699d5e7f4a)](http://www.captzeen.com/helios/index.asp) [Capt Zeen's F-16C profile](https://mega.nz/file/E9NDQayS#xF_juB1ykhClU-CLIPZ_Ws8HHa-ay1nIEY4Wh2eqQ-k)|DCS|[About](http://www.captzeen.com/helios/F16C.asp) |
 
 ### F/A-18C Hornet
