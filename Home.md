@@ -116,6 +116,7 @@
 ### OV-10B Bronco
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
+|[![Soyouz2000's Avator](https://avatars.githubusercontent.com/u/146282794?s=32&v=4) Soyouz2000's Bronco Profile](https://mega.nz/file/cZVXXYbR#59OkSMUpweunkS2qIZNu3rMds4ruZk8wLU9IYnk4ADM)|DCS||
 
 ### P-47D Thunderbolt
 | Profile | Platform | Comments |
