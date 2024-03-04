@@ -30,7 +30,7 @@
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
 |[![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/9578fba4-952e-48cd-bfb8-9b699d5e7f4a)](http://www.captzeen.com/helios/index.asp) [Capt Zeen's AJS-37 Profile](https://mega.nz/file/Iw8WRaTK#B5wNALxAdjSKflEmERMSiQozZFWgmLGEnt7RnN2oYl0)|DCS|[About](http://www.captzeen.com/helios/AJS37.asp) |
-|[![UsagiTono's Avatar](https://cdn.discordapp.com/avatars/812772372821442571/3f5dfe5e38d49b7c2294ee81dcd271b3.webp?size=32)](http://www.captzeen.com/helios/index.asp) [Usagi's AJS-37 Profile](https://www.dropbox.com/scl/fi/8bc67qor7o6hj9j5a4dpm/UsagiAJS37Profile-23.zip?rlkey=ds2yzkdedhe35wytf937yqkr8&dl=0)|DCS|[About]() |
+|[![UsagiTono's Avatar](https://cdn.discordapp.com/avatars/812772372821442571/3f5dfe5e38d49b7c2294ee81dcd271b3.webp?size=32)](http://www.captzeen.com/helios/index.asp) [Usagi's AJS-37 Profile](https://www.dropbox.com/scl/fi/czgo3qi7wu0k77vm00864/UsagiAJS37Profile.zip?rlkey=2h6zbh1foqa276ndd1g0o2ukf&dl=0)|DCS|[About]() |
 
 ### AV-8B N/A Harrier
 | Profile | Platform | Comments |
