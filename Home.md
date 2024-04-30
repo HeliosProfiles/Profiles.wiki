@@ -93,7 +93,8 @@
 
 ### Mi-24p (Hind)
 | Profile | Platform | Comments |
-|-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+|![UsagiYon's Avatar](https://cdn.discordapp.com/avatars/812772372821442571/3f5dfe5e38d49b7c2294ee81dcd271b3.webp?size=32)[Usagi's Mi-24P Profile](https://www.dropbox.com/scl/fi/3nljl4s0pf27jwbspqds5/Usagi-Mi24P-Profile.zip?rlkey=j9f48ifn5z9vjaidammiung30&st=ylvw7bqk&dl=0)| DCS | |
 
 ### MiG-21bis (Fishbed)
 | Profile | Platform | Comments |
