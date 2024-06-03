@@ -73,7 +73,7 @@
 ### F-5E Tiger II
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-5E Profile](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/releases/latest)|DCS| |
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-5E Profile](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/blob/main/README.md)|
 
 ### H-60 ( Blackhawk Variants)
 | Profile | Platform | Comments |
