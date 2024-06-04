@@ -23,7 +23,7 @@
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4) [BlueFin's Apache Profile](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/releases/latest) | DCS | [About](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima#dcs-ah-64d-profile-by-bluefinbima) | |
-|![AceFlight's Avatar](https://cdn.discordapp.com/avatars/363230411125555210/ba72bf3934c18d9e3ddd81178c25929f.webp?size=32) [Ace Flight's Apache Profile](https://files.digitalcombatsimulator.com/userfiles/c08/erkz9zwu8biv5fiogtz3br7edjrof4xf/AH-64_Helios_Profiles.zip) | DCS | [About](https://www.digitalcombatsimulator.com/en/files/search/?q=AH-64+Apache+Helios+Profil) | |
+|![AceFlight's Avatar](https://cdn.discordapp.com/avatars/363230411125555210/ba72bf3934c18d9e3ddd81178c25929f.webp?size=32) [Ace Flight's Apache Profile](https://files.digitalcombatsimulator.com/userfiles/88a/rwxhq7v1rsm5sk4zwpg2dhyt0w7a4cbs/AH64.zip) | DCS | [About](https://www.digitalcombatsimulator.com/en/files/3335588/) | |
 
 
 ### AJS-37 Viggen
@@ -36,6 +36,12 @@
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4)[BlueFin's AV-8B N/A Profile](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima/releases/latest)| DCS | [About](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima#dcs-av-8b-na-profile)|
+
+### Bf-109 K-4 Kurfurst
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+|![AceFlight's Avatar](https://cdn.discordapp.com/avatars/363230411125555210/ba72bf3934c18d9e3ddd81178c25929f.webp?size=32) [Ace Flight's Apache Profile](https://files.digitalcombatsimulator.com/userfiles/f48/ykf31w7l2a3hncyyimdd8h5ia63q4nmb/BF109_K4_Helios.zip) | DCS | [About](https://www.digitalcombatsimulator.com/en/files/3335588/) | |
+
 
 ### F-14 Tomcat
 | Profile | Platform | Comments |
