@@ -157,6 +157,11 @@
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
 |[![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/9578fba4-952e-48cd-bfb8-9b699d5e7f4a)](http://www.captzeen.com/helios/index.asp) [Capt Zeen's SA-342 profile](https://mega.nz/file/Zs01WR7B#fZvzMlk7tFQpYyyOU7Bz-2si7GFpriru6dueWHWqeX8)|DCS|[About](http://www.captzeen.com/helios/SA342.asp) |
 
+### Spitfire LFMkIX
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's Spitfire LFMkIX](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/releases/tag/V1.0.2)|DCS|
+
 ### SU-25T (Frogfoot)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
