@@ -160,7 +160,7 @@
 ### Spitfire LFMkIX
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's Spitfire LFMkIX](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/releases/tag/V1.0.2)|DCS|
+|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's Spitfire LFMkIX](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/releases/tag/V1.0.2)|DCS|[About](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37) |
 
 ### SU-25T (Frogfoot)
 | Profile | Platform | Comments |
