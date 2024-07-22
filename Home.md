@@ -140,7 +140,7 @@
 ### P-47D Thunderbolt
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's P-47D Thunderbolt](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/releases/latest)|DCS||
+|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's P-47D Thunderbolt](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37) |
 
 ### P-51D Mustang (and TF-51D) 
 | Profile | Platform | Comments |
