@@ -42,6 +42,11 @@
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |![AceFlight's Avatar](https://cdn.discordapp.com/avatars/363230411125555210/ba72bf3934c18d9e3ddd81178c25929f.webp?size=32) [Ace Flight's Apache Profile](https://files.digitalcombatsimulator.com/userfiles/f48/ykf31w7l2a3hncyyimdd8h5ia63q4nmb/BF109_K4_Helios.zip) | DCS | [About](https://www.digitalcombatsimulator.com/en/files/3335588/) | |
 
+### CH-47F Chinook
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/blob/main/README.md)|
+
 
 ### F-14 Tomcat
 | Profile | Platform | Comments |
