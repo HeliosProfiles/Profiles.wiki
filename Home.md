@@ -22,7 +22,7 @@
 ### AH-64D Apache
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4) [BlueFin's Apache Profile](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/releases/latest) | DCS | [About](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima#dcs-ah-64d-profile-by-bluefinbima) | |
+|![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4) [BlueFin's Apache Profile](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/releases/latest) | DCS | [About](https://github.com/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima#dcs-ah-64d-profile-by-bluefinbima) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-AH-64D-Profile-By-BlueFinBima/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)| |
 |![AceFlight's Avatar](https://cdn.discordapp.com/avatars/363230411125555210/ba72bf3934c18d9e3ddd81178c25929f.webp?size=32) [Ace Flight's Apache Profile](https://files.digitalcombatsimulator.com/userfiles/88a/rwxhq7v1rsm5sk4zwpg2dhyt0w7a4cbs/AH64.zip) | DCS | [About](https://www.digitalcombatsimulator.com/en/files/3335588/) | |
 
 
@@ -35,7 +35,7 @@
 ### AV-8B N/A Harrier
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4)[BlueFin's AV-8B N/A Profile](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima/releases/latest)| DCS | [About](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima#dcs-av-8b-na-profile)|
+|![BlueFin's Avatar](https://avatars.githubusercontent.com/u/18526232?s=32&v=4)[BlueFin's AV-8B N/A Profile](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima/releases/latest)| DCS | [About](https://github.com/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima#dcs-av-8b-na-profile) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-AV-8B-NA-Profile-BlueFinBima/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 ### Bf-109 K-4 Kurfurst
 | Profile | Platform | Comments |
@@ -45,7 +45,7 @@
 ### CH-47F Chinook
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/blob/main/README.md)|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 
 ### F-14 Tomcat
@@ -61,7 +61,7 @@
 ### F-15E Strike Eagle
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-15E Profile](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37#dcs-f-15e-helios-profile-by-madkreator37)|
+|![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-15E Profile](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37#dcs-f-15e-helios-profile-by-madkreator37) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-F-15E-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20) |
 
 ### F-16 Viper
 | Profile | Platform | Comments |
@@ -84,7 +84,7 @@
 ### F-5E Tiger II
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-5E Profile](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/blob/main/README.md)|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-5E Profile](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 ### H-60 ( Blackhawk Variants)
 | Profile | Platform | Comments |
@@ -145,7 +145,7 @@
 ### P-47D Thunderbolt
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's P-47D Thunderbolt](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/blob/main/README.md) |
+|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's P-47D Thunderbolt](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/releases/latest)|DCS|[About](https://github.com/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-P-47D-Thunderbolt-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 ### P-51D Mustang (and TF-51D) 
 | Profile | Platform | Comments |
@@ -165,7 +165,7 @@
 ### Spitfire LFMkIX
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's Spitfire LFMkIX](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/releases/tag/V1.0.2)|DCS|[About](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/blob/main/README.md) |
+|[![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)MadKreator's Spitfire LFMkIX](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/releases/tag/V1.0.2)|DCS|[About](https://github.com/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-Spitfire-LFMkIX-Profile-By-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 ### SU-25T (Frogfoot)
 | Profile | Platform | Comments |
