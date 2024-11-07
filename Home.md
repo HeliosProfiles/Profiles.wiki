@@ -137,6 +137,12 @@
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
 | [NoNoBear's MMB-339 Profile](https://discord.com/channels/434241908492075010/1131596664109535322/1131611207971897427)|DCS| |
 
+### OH-6A Cayuse / Loach
+| Profile | Platform | Comments | Mod Link |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|--------------|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's OH-6A Profile](https://github.com/HeliosProfiles/DCS-OH6A-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-OH6A-Profile-by-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-OH6A-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)| [Tobsen & Eightball's Module](https://github.com/tobi-be/DCS-OH-6A/releases)
+
+
 ### OV-10B Bronco
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
