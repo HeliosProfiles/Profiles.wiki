@@ -137,6 +137,7 @@
 ### Mirage F-1
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
+|[Nonobeardunord's Mirage F1-EE Profiile](https://drive.google.com/file/d/1IlsO7JNGe8FlvC9lO_rnIJGdmpmIm3JJ/view)|DCS|
 
 ### MMB-339
 | Profile | Platform | Comments |
