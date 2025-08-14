@@ -81,6 +81,11 @@
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |[Nonobeardunord's F4-E Profile](https://drive.google.com/file/d/1vPwGqd1_ouS1K2EwOdmz9LM-JoLTeq6R/view)|DCS|Pilot seat only profile. RIO profile coming soon!|
 
+### F-4U Corsair
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's F-4U Profile](https://github.com/HeliosProfiles/DCS-F4U-1D-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-F4U-1D-Profile-by-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-F-5E-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
+
 ### F-5E Tiger II
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
