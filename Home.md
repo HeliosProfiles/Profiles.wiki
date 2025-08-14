@@ -79,7 +79,7 @@
 ### F-4E Phantom II
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[Nonobeardunord's F4-E Profile](https://drive.google.com/file/d/1vPwGqd1_ouS1K2EwOdmz9LM-JoLTeq6R/view)|DCS|Pilot Seat only Profile. GIB Profile cominsoon!
+|[Nonobeardunord's F4-E Profile](https://drive.google.com/file/d/1vPwGqd1_ouS1K2EwOdmz9LM-JoLTeq6R/view)|DCS|Pilot seat only profile. RIO profile coming soon!|
 
 ### F-5E Tiger II
 | Profile | Platform | Comments |
