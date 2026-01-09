@@ -79,7 +79,7 @@
 ### F-4E Phantom II
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-|[Nonobeardunord's F4-E Profile](https://drive.google.com/file/d/1vPwGqd1_ouS1K2EwOdmz9LM-JoLTeq6R/view)|DCS|Pilot seat only profile. RIO profile coming soon!|
+|[Nonobeardunord's F4-E Profile](https://drive.google.com/file/d/1DhND0EdMEA59xoc__KtyRWwtcRzitHmq/view?usp=drive_link)|DCS|Pilot seat only profile. RIO profile coming soon!|
 
 ### F-4U Corsair
 | Profile | Platform | Comments |
