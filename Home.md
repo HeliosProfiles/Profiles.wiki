@@ -147,7 +147,7 @@
 ### MMB-339
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
-| [NoNoBear's MMB-339 Profile](https://discord.com/channels/434241908492075010/1131596664109535322/1131611207971897427)|DCS| |
+| [NoNoBeardunord's MMB-339 Profile](https://discord.com/channels/434241908492075010/1131596664109535322/1131611207971897427)|DCS| |
 
 ### Mosquito FB MK.VI
 | Profile | Platform | Comments |
