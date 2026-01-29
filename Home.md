@@ -42,10 +42,15 @@
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |![AceFlight's Avatar](https://cdn.discordapp.com/avatars/363230411125555210/ba72bf3934c18d9e3ddd81178c25929f.webp?size=32) [Ace Flight's BF-109 Profile](https://files.digitalcombatsimulator.com/userfiles/f48/ykf31w7l2a3hncyyimdd8h5ia63q4nmb/BF109_K4_Helios.zip) | DCS | [About](https://www.digitalcombatsimulator.com/en/files/3335588/) | |
 
+### C-130J Hercules
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's C-130J Profile](https://github.com/HeliosProfiles/DCS-C-130J-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-C-130J-Profile-by-MadKreator37#) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-C-130J-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
+
 ### CH-47F Chinook
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/blob/main/README.md) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-C-130J-Profile-by-MadKreator37#the-profile) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 
 ### F-14 Tomcat
