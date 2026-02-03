@@ -138,6 +138,11 @@
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
 | [Slicker55 & Capt Zeen's MiG-21bis profile](https://mega.nz/file/css3nBQL#2Y_p4vF3tTTQwP9L-LS3WanMLsSFrIJDWG9V3CZ76CQ)|DCS|[About](http://www.captzeen.com/helios/mig-21bis.asp) |
 
+### Mig-29
+| Profile | Platform | Comments |
+|-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
+|[Nonobeardunord's Mig-29 Profiile](https://drive.google.com/file/d/15N8QepZ_ruSM2Vt3otmWWdyFdUoB3KDA/view?usp=sharing)|DCS|
+
 ### Mirage 2000C (M-2000C)
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|-------------------------------------------------------------|
