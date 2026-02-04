@@ -1,7 +1,9 @@
 <img align=right src="https://avatars.githubusercontent.com/u/140908402?s=100&v=4" 
      alt="Helios Profiles Logo" /> 
 
-# Helios Profile Inventory
+# This page has been replaced by the list [here](https://github.com/HeliosProfiles) and the following list is no longer being maintained.
+
+## Helios Profile Inventory
 
 ### A-4E Skyhawk
 | Profile | Platform | Comments |
